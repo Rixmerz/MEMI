@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "memi": {
+      "command": "node",
+      "args": [
+        "/Users/juanpablodiaz/my_projects/MEMI/dist/index.js",
+        "--stdio"
+      ],
+      "env": {
+        "NODE_ENV": "production",
+        "MEMI_LOG_LEVEL": "info",
+        "MEMI_DB_PATH": "/Users/juanpablodiaz/.memi/memi_memory.db",
+        "MEMI_EMBEDDING_PROVIDER": "tfidf"
+      }
+    }
+  }
+}
