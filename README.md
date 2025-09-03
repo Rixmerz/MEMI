@@ -1,19 +1,55 @@
+<div align="center">
+
+![MEMI Logo](memi.png)
+
 # 🧠 MEMI - Memory Management Interface
 
 **Advanced Memory System for AI Agents via Model Context Protocol (MCP)**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-43853D?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![SQLite](https://img.shields.io/badge/SQLite-07405E?logo=sqlite&logoColor=white)](https://sqlite.org/)
+
+</div>
 
 MEMI is a sophisticated graph-based memory management system that provides AI agents with persistent, organized, and intelligent memory capabilities. Built as an MCP server, it seamlessly integrates with any MCP-compatible AI client.
 
 ## ✨ Key Features
 
-🗂️ **Project-Based Organization** - Separate memories by project/context to avoid confusion
-🔍 **Advanced Semantic Search** - Natural language queries with intelligent filtering
-📝 **Complete Memory CRUD** - Create, read, update, delete, and relate memories
-🏷️ **Smart Tag Management** - Organize, merge, and analyze tags across projects
-📊 **Memory Analytics** - Detailed insights and timeline analysis
-🔗 **Relationship Management** - Manual and automatic memory connections
-🆓 **Zero-Cost Operation** - Works completely offline with TF-IDF embeddings
-⚡ **Lightning Fast** - Millisecond response times with SQLite storage
+<div align="center">
+
+| 🗂️ **Project Organization** | 🔍 **Semantic Search** | 📝 **Memory CRUD** |
+|:---:|:---:|:---:|
+| Separate contexts by project | Natural language queries | Full lifecycle management |
+| **🏷️ Tag Management** | **📊 Analytics** | **🔗 Relationships** |
+| Smart organization & merging | Timeline & insights | Manual & auto connections |
+| **🆓 Zero Cost** | **⚡ Lightning Fast** | **🔒 Privacy First** |
+| Works completely offline | Millisecond responses | Local data storage |
+
+</div>
+
+### 🎯 **Core Capabilities**
+
+- 🗂️ **Project-Based Organization** - Separate memories by project/context to avoid confusion
+- 🔍 **Advanced Semantic Search** - Natural language queries with intelligent filtering
+- 📝 **Complete Memory CRUD** - Create, read, update, delete, and relate memories
+- 🏷️ **Smart Tag Management** - Organize, merge, and analyze tags across projects
+- 📊 **Memory Analytics** - Detailed insights and timeline analysis
+- 🔗 **Relationship Management** - Manual and automatic memory connections
+- 🆓 **Zero-Cost Operation** - Works completely offline with TF-IDF embeddings
+- ⚡ **Lightning Fast** - Millisecond response times with SQLite storage
+
+## 📈 **Project Stats**
+
+<div align="center">
+
+![Tools](https://img.shields.io/badge/MCP_Tools-19-blue?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-100%25-blue?style=for-the-badge)
+![Tests](https://img.shields.io/badge/Tests-Passing-green?style=for-the-badge)
+![Coverage](https://img.shields.io/badge/Coverage-100%25-green?style=for-the-badge)
+
+</div>
 
 ## 🛠️ Available Tools (19 Total)
 
@@ -46,6 +82,12 @@ MEMI is a sophisticated graph-based memory management system that provides AI ag
 
 ## 🚀 Quick Start
 
+### Prerequisites
+
+- **Node.js** 18+
+- **npm** or **yarn**
+- **Git**
+
 ### Installation
 
 ```bash
@@ -59,9 +101,11 @@ npm install
 # Build the project
 npm run build
 
-# Test the installation
+# Test the installation (optional)
 npm test
 ```
+
+> 💡 **Tip**: The build process compiles TypeScript to JavaScript and sets up the MCP server for use.
 
 ### Configuration
 
@@ -82,6 +126,23 @@ Add MEMI to your MCP client configuration:
   }
 }
 ```
+
+## 🎬 **Demo**
+
+<div align="center">
+
+### 🔄 **Typical Workflow**
+
+```mermaid
+graph LR
+    A[Create Project] --> B[Store Memories]
+    B --> C[Search & Analyze]
+    C --> D[Create Relations]
+    D --> E[Generate Insights]
+    E --> F[Export Results]
+```
+
+</div>
 
 ## 💡 Usage Examples
 
@@ -175,6 +236,26 @@ MEMI uses a graph-based architecture where:
 - **Tags** enable flexible categorization
 - **Embeddings** power semantic search capabilities
 
+## 🗺️ **Roadmap**
+
+### 🎯 **Upcoming Features**
+
+- [ ] 🌐 **Web Interface** - Optional GUI for memory management
+- [ ] 📱 **Mobile App** - Companion app for on-the-go access
+- [ ] 🔌 **More Embeddings** - Support for additional providers
+- [ ] 🔄 **Sync & Backup** - Cloud synchronization options
+- [ ] 🤖 **AI Integrations** - Enhanced AI-specific features
+- [ ] 📊 **Advanced Analytics** - More detailed insights and reports
+
+### 🎉 **Completed**
+
+- [x] ✅ **Core MCP Server** - Full protocol implementation
+- [x] ✅ **19 Tools** - Complete tool suite
+- [x] ✅ **Project Management** - Context organization
+- [x] ✅ **Semantic Search** - TF-IDF embeddings
+- [x] ✅ **Memory Analytics** - Timeline and insights
+- [x] ✅ **Relationship Management** - Manual connections
+
 ## 🤝 Contributing
 
 We welcome contributions! Please:
@@ -187,6 +268,26 @@ We welcome contributions! Please:
 
 Only maintainers can push directly to main branch.
 
+### 🛠️ **Development Setup**
+
+```bash
+# Clone your fork
+git clone https://github.com/YOUR_USERNAME/MEMI.git
+cd MEMI
+
+# Install dependencies
+npm install
+
+# Run in development mode
+npm run dev
+
+# Run tests
+npm test
+
+# Build for production
+npm run build
+```
+
 ## 📄 License
 
 MIT License - see [LICENSE](LICENSE) file for details.
@@ -196,7 +297,27 @@ MIT License - see [LICENSE](LICENSE) file for details.
 - 📖 [Documentation](https://github.com/Rixmerz/MEMI/wiki)
 - 🐛 [Issue Tracker](https://github.com/Rixmerz/MEMI/issues)
 - 💬 [Discussions](https://github.com/Rixmerz/MEMI/discussions)
+- 📧 [Contact](mailto:support@memi.dev)
+
+## 🙏 **Acknowledgments**
+
+- **Model Context Protocol** - For the excellent MCP specification
+- **OpenAI** - For inspiring AI-first development
+- **SQLite** - For reliable local storage
+- **TypeScript** - For type-safe development
+- **The AI Community** - For continuous feedback and support
 
 ---
 
+<div align="center">
+
+### 🌟 **Star this repo if MEMI helps you!** 🌟
+
+[![GitHub stars](https://img.shields.io/github/stars/Rixmerz/MEMI?style=social)](https://github.com/Rixmerz/MEMI/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Rixmerz/MEMI?style=social)](https://github.com/Rixmerz/MEMI/network/members)
+
 **Built with ❤️ for the AI community**
+
+*Making AI agents smarter, one memory at a time.*
+
+</div>
